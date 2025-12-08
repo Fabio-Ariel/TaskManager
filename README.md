@@ -45,10 +45,10 @@ Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, o
 ### Instruções para rodar localmente
 
 1. **Clone o repositório**
-   \`\`\`bash
+   ```bash
    git clone https://github.com/seu-usuario/task-manager.git
    cd task-manager
-   
+   ```
 
 2. **Configure o arquivo `.env.local`**
    - Obtenha a string de conexão MongoDB Atlas
