@@ -29,11 +29,11 @@ Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, o
 - [x] Dark Mode Support
 
 ## Requisitos Atendidos
-✅ **Backend & Banco de Dados** - Conexão com MongoDB Atlas, Schemas com Mongoose, CRUD funcional (3.0 pontos)
-✅ **Autenticação & Segurança** - Login/Registro funcional e proteção de rotas (2.0 pontos)
-✅ **Frontend & UI** - Componentes HeroUI com Tailwind, responsividade e loading states (2.0 pontos)
-✅ **Recursos Next.js** - Server vs Client Components, App Router, metadata dinâmico (1.5 pontos)
-✅ **Deploy & Boas Práticas** - Deploy na Vercel, código limpo, try/catch, README (1.5 pontos)
+- ✅ **Backend & Banco de Dados** - Conexão com MongoDB Atlas, Schemas com Mongoose, CRUD funcional (3.0 pontos)
+- ✅ **Autenticação & Segurança** - Login/Registro funcional e proteção de rotas (2.0 pontos)
+- ✅ **Frontend & UI** - Componentes HeroUI com Tailwind, responsividade e loading states (2.0 pontos)
+- ✅ **Recursos Next.js** - Server vs Client Components, App Router, metadata dinâmico (1.5 pontos)
+- ✅ **Deploy & Boas Práticas** - Deploy na Vercel, código limpo, try/catch, README (1.5 pontos)
 
 ## Configuração
 
