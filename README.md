@@ -51,30 +51,32 @@ Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, o
    ```
 
 2. **Configure o arquivo `.env.local`**
+   ```bash
    - Obtenha a string de conexão MongoDB Atlas
    - Gere uma chave secreta: \`openssl rand -base64 32\`
 
    MONGODB_URI=mongodb+srv://usuario:senha@cluster.mongodb.net/tarefas
    NEXTAUTH_URL=http://localhost:3000
    NEXTAUTH_SECRET=sua_chave_gerada_aqui
-   
+   ```
 
-3. **Instale as dependências**
-  
+4. **Instale as dependências**
+   ```bash
    npm install
-   
+   ```
 
-4. **Inicie o servidor de desenvolvimento**
-   
+5. **Inicie o servidor de desenvolvimento**
+   ```bash
    npm run dev
-  
+   ```
 
-5. **Abra no navegador**
+6. **Abra no navegador**
+   ```bash
    - Acesse [http://localhost:3000](http://localhost:3000)
-
+   ```
 
 ## Estrutura de Pastas
-
+```bash
 app/
 ├── (auth)/
 │   ├── login/
@@ -106,7 +108,7 @@ lib/
 ├── db.ts
 └── models.ts
 \`\`\`
-
+```
 ## Fluxo de Autenticação
 1. Usuário acessa a aplicação
 2. Redireciona para login se não autenticado
