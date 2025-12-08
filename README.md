@@ -76,39 +76,39 @@ Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, o
    ```
 
 ## Estrutura de Pastas
-```bash
-app/
-├── (auth)/
-│   ├── login/
-│   ├── signup/
-│   └── layout.tsx
-├── api/
-│   └── auth/ & tasks/
-├── dashboard/
-│   ├── page.tsx
-│   ├── layout.tsx
-│   ├── loading.tsx
-│   └── not-found.tsx
-├── actions/
-│   └── auth.ts
-├── page.tsx
-├── layout.tsx
-└── globals.css
+   ```bash
+   app/
+   ├── (auth)/
+   │   ├── login/
+   │   ├── signup/
+   │   └── layout.tsx
+   ├── api/
+   │   └── auth/ & tasks/
+   ├── dashboard/
+   │   ├── page.tsx
+   │   ├── layout.tsx
+   │   ├── loading.tsx
+   │   └── not-found.tsx
+   ├── actions/
+   │   └── auth.ts
+   ├── page.tsx
+   ├── layout.tsx
+   └── globals.css
 
-components/
-├── layout/
-│   └── header.tsx
-├── tasks/
-│   ├── task-list.tsx
-│   ├── task-form.tsx
-│   └── task-item.tsx
-└── ui/
+   components/
+   ├── layout/
+   │   └── header.tsx
+   ├── tasks/
+   │   ├── task-list.tsx
+   │   ├── task-form.tsx
+   │   └── task-item.tsx
+   └── ui/
 
-lib/
-├── db.ts
-└── models.ts
-\`\`\`
-```
+   lib/
+   ├── db.ts
+   └── models.ts
+   \`\`\`
+   ```
 ## Fluxo de Autenticação
 1. Usuário acessa a aplicação
 2. Redireciona para login se não autenticado
