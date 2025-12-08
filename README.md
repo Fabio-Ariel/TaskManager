@@ -107,7 +107,7 @@ Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, o
    lib/
    ├── db.ts
    └── models.ts
-   \`\`\`
+   
    ```
 ## Fluxo de Autenticação
 1. Usuário acessa a aplicação
