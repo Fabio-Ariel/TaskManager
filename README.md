@@ -10,7 +10,7 @@ Kauã Santos Costa
 Descrição
 
 Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, organizar, atualizar e deletar suas tarefas de forma eficiente.
-O sistema conta com autenticação segura de usuários e persistência de dados em banco NoSQL.
+O sistema conta com autenticação segura de usuários e persistência de dados em banco de dados NoSQL.
 Ideal para organizar projetos pessoais, estudos e trabalho do dia a dia.
 
 Tecnologias
@@ -51,15 +51,15 @@ Funcionalidades
 
 Requisitos Atendidos
 
-✅ Backend & Banco de Dados – Conexão com MongoDB Atlas, Schemas com Mongoose e CRUD funcional (3.0 pontos)
+✅ Backend & Banco de Dados — Conexão com MongoDB Atlas, Schemas com Mongoose, CRUD funcional (3.0 pontos)
 
-✅ Autenticação & Segurança – Login/Registro funcional e proteção de rotas (2.0 pontos)
+✅ Autenticação & Segurança — Login/Registro funcional e proteção de rotas (2.0 pontos)
 
-✅ Frontend & UI – Componentes HeroUI com Tailwind, responsividade e loading states (2.0 pontos)
+✅ Frontend & UI — Componentes HeroUI com Tailwind, responsividade e loading states (2.0 pontos)
 
-✅ Recursos Next.js – Server/Client Components, App Router, metadata dinâmico (1.5 pontos)
+✅ Recursos Next.js — Server vs Client Components, App Router, metadata dinâmico (1.5 pontos)
 
-✅ Deploy & Boas Práticas – Deploy na Vercel, código limpo, try/catch, README (1.5 pontos)
+✅ Deploy & Boas Práticas — Deploy na Vercel, código limpo, try/catch e README (1.5 pontos)
 
 Configuração
 Pré-requisitos
@@ -77,12 +77,14 @@ cd task-manager
 
 2. Configure o arquivo .env.local
 
-Obtenha a string de conexão do MongoDB Atlas e gere a chave secreta:
+Obtenha a string de conexão MongoDB Atlas
+
+Gere uma chave secreta:
 
 openssl rand -base64 32
 
 
-Exemplo do arquivo:
+Exemplo de configuração:
 
 MONGODB_URI=mongodb+srv://usuario:senha@cluster.mongodb.net/tarefas
 NEXTAUTH_URL=http://localhost:3000
@@ -94,7 +96,7 @@ npm install
 4. Inicie o servidor de desenvolvimento
 npm run dev
 
-5. Abra no navegador
+5. Acesse no navegador
 
 http://localhost:3000
 
@@ -134,22 +136,22 @@ Fluxo de Autenticação
 
 Usuário acessa a aplicação
 
-Redirecionamento para login se não autenticado
+Redireciona para login se não estiver autenticado
 
-Cadastro ou login
+Usuário realiza cadastro ou login
 
 NextAuth.js cria sessão segura
 
 Acesso ao dashboard protegido
 
-Operações de tarefas vinculadas ao usuário
+Todas as operações de tarefas ficam vinculadas ao usuário autenticado
 
 Tratamento de Erros
 
-Try/Catch em todas as rotas de API
+Try/Catch aplicado em todas as rotas de API
 
-Validação de entrada em formulários
+Validação de entrada nos formulários
 
-Mensagens de erro amigáveis
+Mensagens de erro amigáveis ao usuário
 
 Logs de erro no servidor
