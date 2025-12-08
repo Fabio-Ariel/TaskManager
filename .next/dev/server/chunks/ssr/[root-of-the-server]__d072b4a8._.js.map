@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 28, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ariel/Downloads/taskmanager-main/taskmanager-main/components/hero-ui-provider.tsx"],"sourcesContent":["\"use client\"\r\n\r\nimport type React from \"react\"\r\n\r\nimport { HeroUIProvider as HeroProvider } from \"@heroui/react\"\r\nimport { ThemeProvider as NextThemesProvider } from \"next-themes\"\r\nimport { useRouter } from \"next/navigation\"\r\n\r\nexport function HeroUIProvider({ children }: { children: React.ReactNode }) {\r\n  const router = useRouter()\r\n\r\n  return (\r\n    <HeroProvider navigate={router.push}>\r\n      <NextThemesProvider attribute=\"class\" defaultTheme=\"system\" enableSystem>\r\n        {children}\r\n      </NextThemesProvider>\r\n    </HeroProvider>\r\n  )\r\n}\r\n"],"names":[],"mappings":";;;;;AAIA;AACA;AACA;AANA;;;;;AAQO,SAAS,eAAe,EAAE,QAAQ,EAAiC;IACxE,MAAM,SAAS,IAAA,+IAAS;IAExB,qBACE,8OAAC,kLAAY;QAAC,UAAU,OAAO,IAAI;kBACjC,cAAA,8OAAC,iKAAkB;YAAC,WAAU;YAAQ,cAAa;YAAS,YAAY;sBACrE;;;;;;;;;;;AAIT"}}]
+}

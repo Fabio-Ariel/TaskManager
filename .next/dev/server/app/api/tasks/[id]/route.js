@@ -1,0 +1,10 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/tasks/[id]/route.js")
+R.c("server/chunks/1b008_next_ddec0221._.js")
+R.c("server/chunks/1b008_next-auth_8fab989e._.js")
+R.c("server/chunks/1b008_openid-client_fc49efd6._.js")
+R.c("server/chunks/1b008_5d079c5d._.js")
+R.c("server/chunks/1b008_9a0bcb3a._.js")
+R.c("server/chunks/[root-of-the-server]__16d84faf._.js")
+R.c("server/chunks/taskmanager-main__next-internal_server_app_api_tasks_[id]_route_actions_c2e13022.js")
+R.m("[project]/taskmanager-main/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/taskmanager-main/app/api/tasks/[id]/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/taskmanager-main/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/taskmanager-main/app/api/tasks/[id]/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

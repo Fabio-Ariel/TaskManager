@@ -1,0 +1,20 @@
+{
+  "node": {
+    "70e4ceee5724e7a54bc3f44d8cf8ad6ce86a15ed88": {
+      "workers": {
+        "app/(auth)/signup/page": {
+          "moduleId": "[project]/taskmanager-main/.next-internal/server/app/(auth)/signup/page/actions.js { ACTIONS_MODULE0 => \"[project]/taskmanager-main/app/actions/auth.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "registerUser",
+          "filename": "taskmanager-main/app/actions/auth.ts"
+        }
+      },
+      "layer": {
+        "app/(auth)/signup/page": "action-browser"
+      },
+      "exportedName": "registerUser",
+      "filename": "taskmanager-main/app/actions/auth.ts"
+    }
+  },
+  "edge": {}
+}
