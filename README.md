@@ -29,11 +29,11 @@ Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, o
 - [x] Dark Mode Support
 
 ## Requisitos Atendidos
-✅ **Backend & Banco de Dados** - Conexão com MongoDB Atlas, Schemas com Mongoose, CRUD funcional (3.0 pontos)
-✅ **Autenticação & Segurança** - Login/Registro funcional e proteção de rotas (2.0 pontos)
-✅ **Frontend & UI** - Componentes HeroUI com Tailwind, responsividade e loading states (2.0 pontos)
-✅ **Recursos Next.js** - Server vs Client Components, App Router, metadata dinâmico (1.5 pontos)
-✅ **Deploy & Boas Práticas** - Deploy na Vercel, código limpo, try/catch, README (1.5 pontos)
+- ✅ **Backend & Banco de Dados** - Conexão com MongoDB Atlas, Schemas com Mongoose, CRUD funcional (3.0 pontos)
+- ✅ **Autenticação & Segurança** - Login/Registro funcional e proteção de rotas (2.0 pontos)
+- ✅ **Frontend & UI** - Componentes HeroUI com Tailwind, responsividade e loading states (2.0 pontos)
+- ✅ **Recursos Next.js** - Server vs Client Components, App Router, metadata dinâmico (1.5 pontos)
+- ✅ **Deploy & Boas Práticas** - Deploy na Vercel, código limpo, try/catch, README (1.5 pontos)
 
 ## Configuração
 
@@ -45,7 +45,7 @@ Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, o
 ### Instruções para rodar localmente
 
 1. **Clone o repositório**
-   \`\`\`bash
+   \`\`\`
    git clone https://github.com/seu-usuario/task-manager.git
    cd task-manager
    \`\`\`
@@ -60,12 +60,12 @@ Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, o
    \`\`\`
 
 3. **Instale as dependências**
-   \`\`\`bash
+   \`\`\`
    npm install
    \`\`\`
 
 4. **Inicie o servidor de desenvolvimento**
-   \`\`\`bash
+   \`\`\`
    npm run dev
    \`\`\`
 
