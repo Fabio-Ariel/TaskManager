@@ -45,36 +45,36 @@ Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, o
 ### Instruções para rodar localmente
 
 1. **Clone o repositório**
-   \`\`\`
+   \`\`\`bash
    git clone https://github.com/seu-usuario/task-manager.git
    cd task-manager
-   \`\`\`
+   
 
 2. **Configure o arquivo `.env.local`**
    - Obtenha a string de conexão MongoDB Atlas
    - Gere uma chave secreta: \`openssl rand -base64 32\`
-   \`\`\`
+
    MONGODB_URI=mongodb+srv://usuario:senha@cluster.mongodb.net/tarefas
    NEXTAUTH_URL=http://localhost:3000
    NEXTAUTH_SECRET=sua_chave_gerada_aqui
-   \`\`\`
+   
 
 3. **Instale as dependências**
-   \`\`\`
+  
    npm install
-   \`\`\`
+   
 
 4. **Inicie o servidor de desenvolvimento**
-   \`\`\`
+   
    npm run dev
-   \`\`\`
+  
 
 5. **Abra no navegador**
    - Acesse [http://localhost:3000](http://localhost:3000)
 
 
 ## Estrutura de Pastas
-\`\`\`
+
 app/
 ├── (auth)/
 │   ├── login/
