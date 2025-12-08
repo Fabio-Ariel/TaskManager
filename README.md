@@ -1,80 +1,104 @@
-# Task Manager - Web II
+Task Manager - Web II
+Equipe
 
-## Equipe
-- Fabio Ariel Vieira Bezerra
-- Rafael Barbosa Ramos
-- Kauã Santos Costa
+Fabio Ariel Vieira Bezerra
 
-## Descrição
-Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, organizar, atualizar e deletar suas tarefas de forma eficiente. O sistema conta com autenticação segura de usuários e persistência de dados em banco de dados NoSQL. Ideal para organizar projetos pessoais, estudos e trabalho do dia a dia.
+Rafael Barbosa Ramos
 
-## Tecnologias
-- Next.js 16+ (App Router)
-- MongoDB Atlas & Mongoose
-- NextUI (HeroUI) & Tailwind CSS
-- NextAuth.js v5
-- TypeScript
+Kauã Santos Costa
 
-## Funcionalidades
-- [x] Cadastro e Login de Usuários
-- [x] CRUD Completo de Tarefas (Create, Read, Update, Delete)
-- [x] Sistema de Prioridades (Baixa, Média, Alta)
-- [x] Marcar Tarefas como Concluídas
-- [x] Filtrar Tarefas (Todas, Ativas, Concluídas)
-- [x] Autenticação Segura com NextAuth.js
-- [x] Proteção de Rotas (Acesso apenas autenticado)
-- [x] Interface Responsiva (Mobile e Desktop)
-- [x] Loading States
-- [x] Tratamento de Erros
-- [x] Dark Mode Support
+Descrição
 
-## Requisitos Atendidos
-- ✅ **Backend & Banco de Dados** - Conexão com MongoDB Atlas, Schemas com Mongoose, CRUD funcional (3.0 pontos)
-- ✅ **Autenticação & Segurança** - Login/Registro funcional e proteção de rotas (2.0 pontos)
-- ✅ **Frontend & UI** - Componentes HeroUI com Tailwind, responsividade e loading states (2.0 pontos)
-- ✅ **Recursos Next.js** - Server vs Client Components, App Router, metadata dinâmico (1.5 pontos)
-- ✅ **Deploy & Boas Práticas** - Deploy na Vercel, código limpo, try/catch, README (1.5 pontos)
+Um gerenciador de tarefas moderno e intuitivo que permite aos usuários criar, organizar, atualizar e deletar suas tarefas de forma eficiente.
+O sistema conta com autenticação segura de usuários e persistência de dados em banco NoSQL.
+Ideal para organizar projetos pessoais, estudos e trabalho do dia a dia.
 
-## Configuração
+Tecnologias
 
-### Pré-requisitos
-- Node.js 18+ instalado
-- Conta MongoDB Atlas (banco em nuvem)
-- Git instalado
+Next.js 16+ (App Router)
 
-### Instruções para rodar localmente
+MongoDB Atlas & Mongoose
 
-1. **Clone o repositório**
-   \`\`\`bash
-   git clone https://github.com/seu-usuario/task-manager.git
-   cd task-manager
-   \`\`\`
+NextUI (HeroUI) & Tailwind CSS
 
-2. **Configure o arquivo `.env.local`**
-   - Obtenha a string de conexão MongoDB Atlas
-   - Gere uma chave secreta: \`openssl rand -base64 32\`
-   \`\`\`
-   MONGODB_URI=mongodb+srv://usuario:senha@cluster.mongodb.net/tarefas
-   NEXTAUTH_URL=http://localhost:3000
-   NEXTAUTH_SECRET=sua_chave_gerada_aqui
-   \`\`\`
+NextAuth.js v5
 
-3. **Instale as dependências**
-   \`\`\`bash
-   npm install
-   \`\`\`
+TypeScript
 
-4. **Inicie o servidor de desenvolvimento**
-   \`\`\`bash
-   npm run dev
-   \`\`\`
+Funcionalidades
 
-5. **Abra no navegador**
-   - Acesse [http://localhost:3000](http://localhost:3000)
+ Cadastro e Login de Usuários
+
+ CRUD Completo de Tarefas (Create, Read, Update, Delete)
+
+ Sistema de Prioridades (Baixa, Média, Alta)
+
+ Marcar Tarefas como Concluídas
+
+ Filtrar Tarefas (Todas, Ativas, Concluídas)
+
+ Autenticação Segura com NextAuth.js
+
+ Proteção de Rotas (Acesso apenas autenticado)
+
+ Interface Responsiva (Mobile e Desktop)
+
+ Loading States
+
+ Tratamento de Erros
+
+ Dark Mode Support
+
+Requisitos Atendidos
+
+✅ Backend & Banco de Dados – Conexão com MongoDB Atlas, Schemas com Mongoose e CRUD funcional (3.0 pontos)
+
+✅ Autenticação & Segurança – Login/Registro funcional e proteção de rotas (2.0 pontos)
+
+✅ Frontend & UI – Componentes HeroUI com Tailwind, responsividade e loading states (2.0 pontos)
+
+✅ Recursos Next.js – Server/Client Components, App Router, metadata dinâmico (1.5 pontos)
+
+✅ Deploy & Boas Práticas – Deploy na Vercel, código limpo, try/catch, README (1.5 pontos)
+
+Configuração
+Pré-requisitos
+
+Node.js 18+
+
+Conta no MongoDB Atlas
+
+Git instalado
+
+Instruções para rodar localmente
+1. Clone o repositório
+git clone https://github.com/seu-usuario/task-manager.git
+cd task-manager
+
+2. Configure o arquivo .env.local
+
+Obtenha a string de conexão do MongoDB Atlas e gere a chave secreta:
+
+openssl rand -base64 32
 
 
-## Estrutura de Pastas
-\`\`\`
+Exemplo do arquivo:
+
+MONGODB_URI=mongodb+srv://usuario:senha@cluster.mongodb.net/tarefas
+NEXTAUTH_URL=http://localhost:3000
+NEXTAUTH_SECRET=sua_chave_gerada_aqui
+
+3. Instale as dependências
+npm install
+
+4. Inicie o servidor de desenvolvimento
+npm run dev
+
+5. Abra no navegador
+
+http://localhost:3000
+
+Estrutura de Pastas
 app/
 ├── (auth)/
 │   ├── login/
@@ -105,21 +129,27 @@ components/
 lib/
 ├── db.ts
 └── models.ts
-\`\`\`
 
-## Fluxo de Autenticação
-1. Usuário acessa a aplicação
-2. Redireciona para login se não autenticado
-3. Realiza cadastro ou login
-4. NextAuth.js cria sessão segura
-5. Acessa dashboard protegido
-6. Operações de tarefas vinculadas ao usuário
+Fluxo de Autenticação
 
-## Tratamento de Erros
-- Try/Catch em todas as rotas de API
-- Validação de entrada em formulários
-- Mensagens de erro amigáveis ao usuário
-- Logs de erro no servidor
+Usuário acessa a aplicação
 
+Redirecionamento para login se não autenticado
 
+Cadastro ou login
 
+NextAuth.js cria sessão segura
+
+Acesso ao dashboard protegido
+
+Operações de tarefas vinculadas ao usuário
+
+Tratamento de Erros
+
+Try/Catch em todas as rotas de API
+
+Validação de entrada em formulários
+
+Mensagens de erro amigáveis
+
+Logs de erro no servidor
